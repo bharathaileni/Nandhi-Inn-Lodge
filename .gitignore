@@ -1,0 +1,30 @@
+# Frontend dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/.eslintcache
+
+# Backend dependencies and cache
+backend/venv/
+backend/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+
+# Database files
+*.sqlite3
+*.db
+backend/lodgedb.db
+
+# Environment variables / Secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files / OS files
+.DS_Store
+Thumbs.db
+frontend-temp/
